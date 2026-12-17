@@ -1,0 +1,17 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.env
+
+# Local research material
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated outputs
+outputs/figures/*
+outputs/tables/*
+outputs/reports/*
